@@ -1,0 +1,10 @@
+{
+  "image": "/images/zundamon/vtuber/expressions-v5/faces.png",
+  "width": 1120,
+  "height": 950,
+  "cellWidth": 280,
+  "cellHeight": 190,
+  "anchor": { "x": 180, "y": 235 },
+  "rows": ["normal", "happy", "angry", "sad", "fun"],
+  "columns": ["eyes-open-mouth-closed", "eyes-open-mouth-open", "eyes-closed-mouth-closed", "eyes-closed-mouth-open"]
+}

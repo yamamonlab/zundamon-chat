@@ -1,0 +1,10 @@
+.vtuber-portrait {
+  width: min(100%, 580px);
+  aspect-ratio: 680 / 744;
+  transform-origin: 50% 100%;
+  transform: translateY(var(--bust-y, 0px)) rotate(var(--bust-tilt, 0deg));
+}
+.vtuber-portrait__art { width: 100%; height: 100%; display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .vtuber-portrait { transform: none; }
+}

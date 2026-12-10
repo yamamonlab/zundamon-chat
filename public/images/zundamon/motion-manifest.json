@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "renderer": "atlas",
+  "fallbackRenderer": "png",
+  "futureAtlas": {
+    "cellWidth": 320,
+    "cellHeight": 360,
+    "columns": 8,
+    "anchor": "bottom-center",
+    "recommendedGroups": ["base", "reaction", "resident"]
+  },
+  "fallbackAssets": {
+    "normal": {
+      "closed": "/images/zundamon/mouth_close.png",
+      "open": "/images/zundamon/mouth_open.png"
+    },
+    "happy": {
+      "closed": "/images/zundamon/happy_close.png",
+      "open": "/images/zundamon/happy_open.png"
+    },
+    "excited": {
+      "closed": "/images/zundamon/excited_close.png",
+      "open": "/images/zundamon/excited_open.png"
+    },
+    "thinking": {
+      "closed": "/images/zundamon/thinking_close.png",
+      "open": "/images/zundamon/thinking_open.png"
+    },
+    "sad": {
+      "closed": "/images/zundamon/sad_close.png",
+      "open": "/images/zundamon/sad_open.png"
+    }
+  },
+  "motionRows": [
+    { "state": "idle", "row": "idle", "frames": 8, "frameMs": 180, "group": "base" },
+    { "state": "waiting", "row": "idle", "frames": 8, "frameMs": 160, "group": "base" },
+    { "state": "listening", "row": "listen", "frames": 8, "frameMs": 120, "group": "base" },
+    { "state": "thinking", "row": "think", "frames": 8, "frameMs": 130, "group": "base" },
+    { "state": "speaking", "row": "talk", "frames": 8, "frameMs": 90, "group": "reaction" },
+    { "state": "failed", "row": "alert", "frames": 8, "frameMs": 140, "group": "reaction" },
+    { "state": "waving", "row": "wave", "frames": 8, "frameMs": 110, "group": "reaction" },
+    { "state": "jumping", "row": "jump", "frames": 8, "frameMs": 95, "group": "reaction" },
+    { "state": "dragging", "row": "drag", "frames": 8, "frameMs": 100, "group": "resident" },
+    { "state": "minimized", "row": "mini", "frames": 8, "frameMs": 170, "group": "resident" }
+  ],
+  "fallbackFrameSequences": {
+    "source": "src/services/petMotionFrames.ts",
+    "slotCount": 8,
+    "attributes": ["data-motion-row", "data-motion-slot", "data-motion-intensity"],
+    "rules": [
+      "speaking alternates close/open mouth frames and starts from the current amplitude-derived mouth state.",
+      "thinking forces thinking expression frames regardless of prior assistant emotion.",
+      "failed forces sad expression frames as the alert fallback while backend recovery UI is visible.",
+      "listening preserves current emotion identity while adding low-amplitude mouth-frame variation.",
+      "prefers-reduced-motion returns the first frame and disables runtime slot cycling."
+    ]
+  },
+  "previewAtlas": {
+    "strategy": "deterministic-existing-png-split-atlas",
+    "manifest": "/images/zundamon/generated/zundamon-preview-manifest.json",
+    "groups": {
+      "base": {
+        "atlasPng": "/images/zundamon/generated/zundamon-existing-png-base-atlas.png",
+        "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-base-contact-sheet.png"
+      },
+      "reaction": {
+        "atlasPng": "/images/zundamon/generated/zundamon-existing-png-reaction-atlas.png",
+        "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-reaction-contact-sheet.png"
+      },
+      "resident": {
+        "atlasPng": "/images/zundamon/generated/zundamon-existing-png-resident-atlas.png",
+        "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-resident-contact-sheet.png"
+      }
+    },
+    "status": "formal-default"
+  },
+  "qa": [
+    "Generate additional Atlas rows only from explicitly approved seed frames.",
+    "Keep character identity, outfit, palette, proportions, and facing direction stable.",
+    "Contact sheets are QA-only and are not runtime assets.",
+    "Runtime should read row/frame metadata from manifest rather than hardcoding source rectangles."
+  ]
+}

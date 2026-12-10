@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "readiness-surface",
+      "path": "/images/ui/readiness-surface.webp",
+      "role": "Subtle texture layer for Commercial UX readiness panel",
+      "runtime": true,
+      "variants": [
+        {
+          "format": "webp",
+          "path": "/images/ui/readiness-surface.webp",
+          "bytes": 15112,
+          "sha256": "6a9f15859961bda0ca18e6764afdc5380e4dbb438aa7e54053d3cd75b1a73612",
+          "usage": "primary runtime texture for browsers with WebP support",
+          "processing": "Converted from readiness-surface.png with cwebp -q 82"
+        },
+        {
+          "format": "png",
+          "path": "/images/ui/readiness-surface.png",
+          "bytes": 702370,
+          "sha256": "6dadf73b76df44874234d97ad992483eb3d8985007ad8a4e1326c8a219d7f85e",
+          "usage": "PNG fallback and provenance-preserving reference",
+          "processing": "Copied into public/images/ui and resized to 960px max dimension with sips -Z 960"
+        }
+      ],
+      "unavailableVariants": [
+        {
+          "format": "avif",
+          "reason": "avifenc was not available in the local toolchain during 2026-06-04 optimization pass"
+        }
+      ],
+      "source": {
+        "mode": "built-in image_gen",
+        "generatedImageId": "019e901e-6590-7850-af80-4b241c061fba",
+        "sourceFilename": "ig_00e4a48a5a8092dc016a20d3c0f7a88191999867815fa35ac3.png",
+        "runtimeProcessing": "Copied into public/images/ui, resized to 960px max dimension with sips -Z 960, then converted to WebP with cwebp -q 82"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: subtle WebP-ready UI surface texture for a compact local AI desktop companion app. Primary request: create a premium dark glass cockpit-like background texture for a readiness panel and app shell. Scene/backdrop: deep charcoal glass, soft zunda-green accents, faint cyan service telemetry lines, gentle layered depth, subtle fine grain, small luminous edge highlights. Composition: abstract texture only, no central subject, no UI text, no icons, no buttons, no character, no logo. Constraints: no readable text, no brand imitation, no mascot, no official character art, no heavy glare, no busy details, no hard vignette, no purple gradient dominance. Output intent: tile-friendly or crop-friendly texture layer behind CSS-controlled UI, calm commercial polish, high contrast but restrained."
+    }
+  ]
+}

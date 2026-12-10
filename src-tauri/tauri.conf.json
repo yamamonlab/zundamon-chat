@@ -1,0 +1,60 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "ずんだもん",
+  "version": "0.1.0",
+  "identifier": "com.zerogravity.zundamon",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "pnpm dev",
+    "beforeBuildCommand": "pnpm build"
+  },
+  "app": {
+    "macOSPrivateApi": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "ずんだもん",
+        "width": 420,
+        "height": 600,
+        "minWidth": 300,
+        "minHeight": 400,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": false,
+        "center": false,
+        "x": 20,
+        "y": 40,
+        "skipTaskbar": true,
+        "visibleOnAllWorkspaces": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost http://localhost:11434 http://127.0.0.1:11434 http://localhost:50021 http://127.0.0.1:50021 http://localhost:5100 http://127.0.0.1:5100; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: https://asset.localhost blob: data:; media-src 'self' asset: https://asset.localhost blob:; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'"
+    },
+    "trayIcon": {
+      "iconPath": "icons/icon.png",
+      "iconAsTemplate": true,
+      "tooltip": "ずんだもん常駐コンパニオン"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Utility",
+    "shortDescription": "ずんだもんAI常駐コンパニオン",
+    "longDescription": "いつも画面の端にいるずんだもん。音声会話、リアルタイム対話、デスクトップ常駐。",
+    "macOS": {
+      "minimumSystemVersion": "12.0"
+    }
+  }
+}

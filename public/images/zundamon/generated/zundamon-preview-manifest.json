@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "generatedBy": "scripts/generate-zundamon-preview-atlas.mjs",
+  "strategy": "deterministic-existing-png-split-atlas",
+  "frameSize": {
+    "width": 320,
+    "height": 360
+  },
+  "columns": 8,
+  "groups": [
+    "base",
+    "reaction",
+    "resident"
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "group": "base",
+      "groupRowIndex": 0,
+      "state": "idle",
+      "motionRow": "idle",
+      "emotion": "normal",
+      "pattern": [
+        "close",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 1,
+      "group": "base",
+      "groupRowIndex": 1,
+      "state": "waiting",
+      "motionRow": "idle",
+      "emotion": "normal",
+      "pattern": [
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "close",
+        "open",
+        "close"
+      ]
+    },
+    {
+      "index": 2,
+      "group": "base",
+      "groupRowIndex": 2,
+      "state": "listening",
+      "motionRow": "listen",
+      "emotion": "happy",
+      "pattern": [
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 3,
+      "group": "base",
+      "groupRowIndex": 3,
+      "state": "thinking",
+      "motionRow": "think",
+      "emotion": "thinking",
+      "pattern": [
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 4,
+      "group": "reaction",
+      "groupRowIndex": 0,
+      "state": "speaking",
+      "motionRow": "talk",
+      "emotion": "happy",
+      "pattern": [
+        "open",
+        "close",
+        "open",
+        "close",
+        "open",
+        "open",
+        "close",
+        "open"
+      ]
+    },
+    {
+      "index": 5,
+      "group": "reaction",
+      "groupRowIndex": 1,
+      "state": "failed",
+      "motionRow": "alert",
+      "emotion": "sad",
+      "pattern": [
+        "close",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close"
+      ]
+    },
+    {
+      "index": 6,
+      "group": "reaction",
+      "groupRowIndex": 2,
+      "state": "waving",
+      "motionRow": "wave",
+      "emotion": "happy",
+      "pattern": [
+        "open",
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 7,
+      "group": "reaction",
+      "groupRowIndex": 3,
+      "state": "jumping",
+      "motionRow": "jump",
+      "emotion": "excited",
+      "pattern": [
+        "open",
+        "close",
+        "open",
+        "close",
+        "open",
+        "close",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 8,
+      "group": "resident",
+      "groupRowIndex": 0,
+      "state": "running",
+      "motionRow": "run",
+      "emotion": "excited",
+      "pattern": [
+        "open",
+        "close",
+        "open",
+        "close",
+        "open",
+        "close",
+        "open",
+        "close"
+      ]
+    },
+    {
+      "index": 9,
+      "group": "resident",
+      "groupRowIndex": 1,
+      "state": "review",
+      "motionRow": "review",
+      "emotion": "smug",
+      "pattern": [
+        "close",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close"
+      ]
+    },
+    {
+      "index": 10,
+      "group": "resident",
+      "groupRowIndex": 2,
+      "state": "dragging",
+      "motionRow": "drag",
+      "emotion": "normal",
+      "pattern": [
+        "close",
+        "open",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "close"
+      ]
+    },
+    {
+      "index": 11,
+      "group": "resident",
+      "groupRowIndex": 3,
+      "state": "minimized",
+      "motionRow": "mini",
+      "emotion": "normal",
+      "pattern": [
+        "close",
+        "close",
+        "close",
+        "close",
+        "open",
+        "close",
+        "close",
+        "close"
+      ]
+    }
+  ],
+  "artifacts": {
+    "base": {
+      "atlasSvg": "/images/zundamon/generated/zundamon-existing-png-base-atlas.svg",
+      "atlasPng": "/images/zundamon/generated/zundamon-existing-png-base-atlas.png",
+      "contactSheetSvg": "/images/zundamon/generated/zundamon-existing-png-base-contact-sheet.svg",
+      "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-base-contact-sheet.png"
+    },
+    "reaction": {
+      "atlasSvg": "/images/zundamon/generated/zundamon-existing-png-reaction-atlas.svg",
+      "atlasPng": "/images/zundamon/generated/zundamon-existing-png-reaction-atlas.png",
+      "contactSheetSvg": "/images/zundamon/generated/zundamon-existing-png-reaction-contact-sheet.svg",
+      "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-reaction-contact-sheet.png"
+    },
+    "resident": {
+      "atlasSvg": "/images/zundamon/generated/zundamon-existing-png-resident-atlas.svg",
+      "atlasPng": "/images/zundamon/generated/zundamon-existing-png-resident-atlas.png",
+      "contactSheetSvg": "/images/zundamon/generated/zundamon-existing-png-resident-contact-sheet.svg",
+      "contactSheetPng": "/images/zundamon/generated/zundamon-existing-png-resident-contact-sheet.png"
+    }
+  },
+  "qa": [
+    "Atlas is generated from existing approved PNG files only.",
+    "Cells are fixed at 320x360 with 8 columns.",
+    "Motion rows are split into base, reaction, and resident groups to preserve Atlas scale and reduce repair scope.",
+    "Atlas artifacts are the formal runtime default; approved PNG files remain an explicit fallback.",
+    "Contact sheets are QA-only and are not runtime assets."
+  ]
+}

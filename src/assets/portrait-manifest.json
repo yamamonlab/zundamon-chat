@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "character": "zundamon-prototype",
+  "sheet": { "src": "/images/zundamon/vtuber/portrait-sheet-v1.png", "width": 2172, "height": 724 },
+  "frame_layout": {
+    "body": { "x": 104, "y": 0, "width": 640, "height": 724 },
+    "mouthOpen": { "x": 1056, "y": 369, "width": 76, "height": 54 },
+    "eyesClosed": { "x": 1631, "y": 269, "width": 252, "height": 82 }
+  },
+  "anchors": {
+    "mouthOpen": { "x": 281, "y": 369 },
+    "eyesClosed": { "x": 189, "y": 269 }
+  },
+  "motion": { "blinkPeriodMs": 4700, "blinkDurationMs": 140, "mouthThreshold": 0.065 },
+  "provenance": {
+    "kind": "AI-generated prototype illustration",
+    "generator": "built-in image_gen",
+    "generatedDate": "2026-09-11",
+    "sha256": "6555771ac046c22573376623a50f2ea8cb1aed1457102437215e14d95784ec79",
+    "rightsStatus": "Character terms and publication approval not yet verified; not official artwork.",
+    "referenceMethod": "aldegad/sprite-gen: explicit frame_layout and separate layer tracks; no source code copied"
+  }
+}

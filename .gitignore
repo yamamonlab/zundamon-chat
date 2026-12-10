@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+*.local
+*.log
+coverage/
+coverage-inventory/
+.coverage
+test-results/
+__pycache__/
+.venv/
+backend/.venv/
+src-tauri/target/
+
+# Generated/raw episode media. Keep source specs and generators in git; keep
+# rendered images/audio in artifact storage or regenerate them locally.
+novel-game/assets/**
+!novel-game/assets/
+!novel-game/assets/README.md

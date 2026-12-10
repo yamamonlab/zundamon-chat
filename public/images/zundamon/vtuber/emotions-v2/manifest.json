@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "image": "atlas.png",
+  "cellWidth": 512,
+  "cellHeight": 768,
+  "columns": 4,
+  "rows": ["normal", "happy", "angry", "sad", "fun"],
+  "frames": ["pose-a-closed", "pose-a-open", "pose-b-closed", "pose-b-open"],
+  "anchor": {"x": 256, "footY": 744},
+  "status": "prototype",
+  "voiceIntegrated": false
+}

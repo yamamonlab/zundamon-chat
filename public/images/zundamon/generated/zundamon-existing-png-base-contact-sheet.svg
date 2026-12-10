@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2710" height="1440" viewBox="0 0 2710 1440">
+<rect width="100%" height="100%" fill="#070b12" />
+<rect x="0" y="0" width="150" height="360" fill="#101827" />
+<text x="16" y="56" fill="#a7f35c" font-family="Arial, sans-serif" font-size="18" font-weight="700">idle</text>
+<text x="16" y="86" fill="#e5f7ff" font-family="Arial, sans-serif" font-size="13">idle</text>
+<text x="16" y="112" fill="#67e8f9" font-family="Arial, sans-serif" font-size="12">base</text>
+<rect x="150" y="0" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="162" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 0</text>
+<image href="../mouth_close.png" x="160" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="470" y="0" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="482" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 1</text>
+<image href="../mouth_close.png" x="480" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="790" y="0" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="802" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 2</text>
+<image href="../mouth_close.png" x="800" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1110" y="0" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1122" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 3</text>
+<image href="../mouth_open.png" x="1120" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1430" y="0" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="1442" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 4</text>
+<image href="../mouth_close.png" x="1440" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1750" y="0" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1762" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 5</text>
+<image href="../mouth_close.png" x="1760" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2070" y="0" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="2082" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 6</text>
+<image href="../mouth_close.png" x="2080" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2390" y="0" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="2402" y="24" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 7</text>
+<image href="../mouth_close.png" x="2400" y="44" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="0" y="360" width="150" height="360" fill="#101827" />
+<text x="16" y="416" fill="#a7f35c" font-family="Arial, sans-serif" font-size="18" font-weight="700">idle</text>
+<text x="16" y="446" fill="#e5f7ff" font-family="Arial, sans-serif" font-size="13">waiting</text>
+<text x="16" y="472" fill="#67e8f9" font-family="Arial, sans-serif" font-size="12">base</text>
+<rect x="150" y="360" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="162" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 0</text>
+<image href="../mouth_close.png" x="160" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="470" y="360" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="482" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 1</text>
+<image href="../mouth_close.png" x="480" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="790" y="360" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="802" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 2</text>
+<image href="../mouth_open.png" x="800" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1110" y="360" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1122" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 3</text>
+<image href="../mouth_close.png" x="1120" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1430" y="360" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="1442" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 4</text>
+<image href="../mouth_close.png" x="1440" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1750" y="360" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1762" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 5</text>
+<image href="../mouth_close.png" x="1760" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2070" y="360" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="2082" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 6</text>
+<image href="../mouth_open.png" x="2080" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2390" y="360" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="2402" y="384" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 7</text>
+<image href="../mouth_close.png" x="2400" y="404" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="0" y="720" width="150" height="360" fill="#101827" />
+<text x="16" y="776" fill="#a7f35c" font-family="Arial, sans-serif" font-size="18" font-weight="700">listen</text>
+<text x="16" y="806" fill="#e5f7ff" font-family="Arial, sans-serif" font-size="13">listening</text>
+<text x="16" y="832" fill="#67e8f9" font-family="Arial, sans-serif" font-size="12">base</text>
+<rect x="150" y="720" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="162" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 0</text>
+<image href="../happy_close.png" x="160" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="470" y="720" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="482" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 1</text>
+<image href="../happy_close.png" x="480" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="790" y="720" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="802" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 2</text>
+<image href="../happy_open.png" x="800" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1110" y="720" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1122" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 3</text>
+<image href="../happy_close.png" x="1120" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1430" y="720" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="1442" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 4</text>
+<image href="../happy_close.png" x="1440" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1750" y="720" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1762" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 5</text>
+<image href="../happy_open.png" x="1760" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2070" y="720" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="2082" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 6</text>
+<image href="../happy_close.png" x="2080" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2390" y="720" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="2402" y="744" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 7</text>
+<image href="../happy_close.png" x="2400" y="764" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="0" y="1080" width="150" height="360" fill="#101827" />
+<text x="16" y="1136" fill="#a7f35c" font-family="Arial, sans-serif" font-size="18" font-weight="700">think</text>
+<text x="16" y="1166" fill="#e5f7ff" font-family="Arial, sans-serif" font-size="13">thinking</text>
+<text x="16" y="1192" fill="#67e8f9" font-family="Arial, sans-serif" font-size="12">base</text>
+<rect x="150" y="1080" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="162" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 0</text>
+<image href="../thinking_close.png" x="160" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="470" y="1080" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="482" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 1</text>
+<image href="../thinking_close.png" x="480" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="790" y="1080" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="802" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 2</text>
+<image href="../thinking_open.png" x="800" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1110" y="1080" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1122" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 3</text>
+<image href="../thinking_close.png" x="1120" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1430" y="1080" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="1442" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 4</text>
+<image href="../thinking_close.png" x="1440" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="1750" y="1080" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="1762" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 5</text>
+<image href="../thinking_open.png" x="1760" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2070" y="1080" width="320" height="360" fill="#0b1220" stroke="#263855" />
+<text x="2082" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 6</text>
+<image href="../thinking_close.png" x="2080" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+<rect x="2390" y="1080" width="320" height="360" fill="#0e1728" stroke="#263855" />
+<text x="2402" y="1104" fill="#8da2c0" font-family="Arial, sans-serif" font-size="12">slot 7</text>
+<image href="../thinking_close.png" x="2400" y="1124" width="300" height="300" preserveAspectRatio="xMidYMid meet" />
+</svg>
