@@ -1,4 +1,4 @@
-.PHONY: dev whisper frontend dev-all ollama-tauri tauri tauri-dev setup-whisper lint typecheck test coverage coverage-inventory backend-test guards e2e check
+.PHONY: dev whisper frontend dev-all ollama-tauri tauri tauri-dev setup-whisper lint typecheck test coverage coverage-inventory backend-test guards e2e audit check
 
 PYTHON ?= python3
 OLLAMA_TAURI_ORIGINS ?= http://tauri.localhost,tauri://localhost,http://localhost:5173,http://127.0.0.1:5173
@@ -71,4 +71,7 @@ guards:
 e2e:
 	pnpm test:e2e
 
-check: lint typecheck test coverage coverage-inventory backend-test guards
+audit:
+	pnpm audit --audit-level moderate
+
+check: lint typecheck test coverage coverage-inventory backend-test guards audit
